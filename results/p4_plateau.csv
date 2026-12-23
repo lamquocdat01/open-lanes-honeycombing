@@ -1,0 +1,9 @@
+zone,source,subset,lots,W_mean,lo,hi,spearman_n_W,sp_lo,sp_hi,model_plateau,status
+development,line,all sizes,610,163.7344,158.7143,168.9607,-0.2293,-0.3072,-0.1441,149.968,exploratory
+development,line,lots above 80,554,158.0217,153.0451,163.2099,-0.1423,-0.2259,-0.0624,149.968,exploratory
+development,other,all sizes,407,70.2113,63.4261,76.8971,-0.0197,-0.1137,0.0677,149.968,exploratory
+development,other,lots above 80,153,61.8627,53.049,71.0735,-0.2732,-0.4115,-0.1145,149.968,exploratory
+test,line,all sizes,184,149.25,138.1628,161.3043,-0.0054,-0.1605,0.1647,149.968,exploratory
+test,line,lots above 80,166,148.2048,137.0239,161.0548,0.0402,-0.1301,0.2055,149.968,exploratory
+test,other,all sizes,118,45.3136,37.1352,54.1275,0.0721,-0.0973,0.2366,149.968,exploratory
+test,other,lots above 80,26,50.5,33.6135,69.7317,-0.3645,-0.648,-0.0013,149.968,exploratory

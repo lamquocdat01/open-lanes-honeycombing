@@ -1,0 +1,13 @@
+reference,subset,lots,K_snapshot,K_log,bias,lo,hi,mean_abs_diff,pearson,spearman,q05,q25,q50,q75,q95,within_3,pallets_log_over_snapshot,status
+log with removals and relocations,all,85,14.0,13.0,0.2882,-0.0001,0.5882,0.7588,0.982,0.9536,-2.0,0.0,0.0,1.0,2.8,0.9412,1.0164,exploratory
+log with removals and relocations,20-80,23,2.0,2.0,-0.1739,-0.6087,0.1522,0.3913,0.9855,0.9494,-1.0,0.0,0.0,0.0,0.95,0.9565,1.0411,exploratory
+log with removals and relocations,81-500,51,16.0,15.0,0.402,0.0,0.8529,0.9314,0.9745,0.936,-2.0,0.0,0.0,1.0,3.5,0.9412,1.0172,exploratory
+log with removals and relocations,>500,11,19.0,18.0,0.7273,0.0909,1.7273,0.7273,0.6342,0.6692,0.0,0.0,0.0,1.0,3.0,0.9091,1.0128,exploratory
+log with removals and relocations,line,50,18.0,18.0,0.45,-0.01,0.98,1.15,0.8506,0.7795,-2.0,0.0,0.0,1.0,4.0,0.9,1.017,exploratory
+log with removals and relocations,off-line,35,3.0,3.0,0.0571,-0.1286,0.2429,0.2,0.9285,0.9642,-0.15,0.0,0.0,0.0,1.0,1.0,1.0134,exploratory
+"log, entries only",all,85,14.0,13.0,0.0824,-0.2709,0.4235,0.8118,0.9755,0.9338,-3.6,0.0,0.0,0.0,2.0,0.9059,1.0164,exploratory
+"log, entries only",20-80,23,2.0,2.0,-0.3913,-0.913,0.0,0.3913,0.9828,0.9988,-3.7,0.0,0.0,0.0,0.0,0.913,1.0411,exploratory
+"log, entries only",81-500,51,16.0,16.0,0.2157,-0.1765,0.6275,0.7255,0.9776,0.9433,-1.5,0.0,0.0,1.0,2.0,0.9412,1.0172,exploratory
+"log, entries only",>500,11,19.0,18.0,0.4545,-1.2727,2.0932,2.0909,-0.3676,-0.4389,-4.5,0.0,1.0,1.5,4.0,0.7273,1.0128,exploratory
+"log, entries only",line,50,18.0,18.0,0.1,-0.52,0.7,1.34,0.7813,0.677,-4.0,0.0,0.0,1.0,3.1,0.84,1.017,exploratory
+"log, entries only",off-line,35,3.0,3.0,0.0571,0.0,0.1429,0.0571,0.9869,0.976,0.0,0.0,0.0,0.0,0.3,1.0,1.0134,exploratory

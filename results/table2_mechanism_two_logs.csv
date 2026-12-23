@@ -1,0 +1,7 @@
+item,value_day23,lo_day23,hi_day23,n_day23,threshold_day23,value_days122_133,lo_days122_133,hi_days122_133,n_days122_133,source
+a: trips with exactly 4 pallets,0.9073,0.8754,0.9361,313,0.85,0.9439,0.938,0.9497,5969,"existing (PL-A, registered in registration PG)"
+b: trips of >=3 pallets into >=3 lanes,0.934,0.9043,0.9604,303,0.7,0.8942,0.8869,0.9022,5878,"existing (PL-A, registered in registration PG)"
+c: trips in one block,1.0,1.0,1.0,313,0.95,1.0,1.0,1.0,5969,"existing (PL-A, registered in registration PG)"
+d: q (used tier | both choices),0.9373,0.91,0.9611,590,0.8,0.9475,0.9424,0.9524,13506,"existing (PL-A, registered in registration PG)"
+"d: random level, same picks",0.675,0.6541,0.6956,590,,0.6392,0.6352,0.6431,13506,"existing (PL-A, registered in registration PG)"
+d: q minus random,0.2623,0.2365,0.2879,590,0.15,0.3083,0.3029,0.3136,13506,"existing (PL-A, registered in registration PG)"

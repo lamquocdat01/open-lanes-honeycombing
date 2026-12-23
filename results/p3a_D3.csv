@@ -1,0 +1,7 @@
+set,comparators,best,best_wmape,rule_wmape,diff,lo,hi,rule_better,status
+all,D3 set,"E4e K by size and source, expected",0.4505,0.4849,0.0344,-0.0075,0.0807,False,exploratory
+all,with harder set,H5 median W per bin and source,0.4312,0.4849,0.0537,0.0246,0.0868,False,exploratory
+line,D3 set,E1 mean W per bin,0.3666,0.3715,0.0049,-0.0355,0.0516,False,exploratory
+line,with harder set,H4 median W per bin,0.3599,0.3715,0.0116,-0.0351,0.0636,False,exploratory
+off-line,D3 set,"E4e K by size and source, expected",0.7543,1.0673,0.313,0.1666,0.5123,False,exploratory
+off-line,with harder set,"E4e K by size and source, expected",0.7543,1.0673,0.313,0.1666,0.5123,False,exploratory

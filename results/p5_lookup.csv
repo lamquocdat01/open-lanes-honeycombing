@@ -1,0 +1,7 @@
+source,group,dev_lots,K,d,trapped,dev_W,test_lots,test_W,status
+line,20-80,56,14,18.3075,121.1527,220.25,18,158.8889,exploratory
+line,81-500,421,18,18.3075,155.7677,158.1211,111,143.0811,exploratory
+line,>500,133,20,18.3075,173.0752,157.7068,55,158.5455,exploratory
+other,20-80,254,3,19.2614,27.3921,75.2402,92,43.8478,exploratory
+other,81-500,152,8,19.2614,73.0456,62.2303,25,51.52,exploratory
+other,>500,1,10,19.2614,91.307,6.0,1,25.0,exploratory

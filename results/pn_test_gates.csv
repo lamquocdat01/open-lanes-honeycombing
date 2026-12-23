@@ -1,0 +1,7 @@
+tag,lots,ratio,ratio_lo,ratio_hi,K,K_lo,K_hi,H1,total,groups,bins_ok,bins,need,H2,diff,lo,hi,H3
+test_pooled,302,1.578,1.499,1.687,14.0,12.0,16.0,True,True,True,6,8,6,True,-0.224,-0.291,-0.159,True
+testA,94,1.49,1.409,1.591,16.25,12.0,18.0,True,False,False,7,8,6,False,-0.181,-0.317,-0.011,True
+testB,208,1.619,1.514,1.779,13.25,11.0,15.0,True,True,True,6,8,6,True,-0.242,-0.315,-0.172,True
+test_pooled_strict,174,1.548,1.489,1.623,15.0,12.0,17.0,True,True,True,4,8,6,False,-0.265,-0.334,-0.197,True
+testA_strict,66,1.505,1.416,1.62,17.0,14.0,18.0,True,True,False,6,6,5,False,-0.343,-0.462,-0.217,True
+testB_strict,108,1.575,1.497,1.683,13.0,10.0,17.0,True,True,True,6,7,6,True,-0.222,-0.309,-0.143,True

@@ -1,0 +1,4 @@
+set,lots,slope,slope_lo,slope_hi,intercept,int_lo,int_hi,R2,spearman,status
+all,302,0.6994,0.5513,0.8565,21.8881,5.9279,38.7099,0.2439,0.5365,exploratory
+line,184,0.2016,-0.1645,0.5622,116.6688,61.6888,174.4189,0.0085,0.1636,exploratory
+off-line,118,0.0095,-0.134,0.2159,44.6931,30.9966,58.7587,0.0001,0.0757,exploratory

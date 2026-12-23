@@ -1,0 +1,9 @@
+period,days,fill,trapped,relocated_per_day,status
+Month 1,10,0.4383,0.2993,169.076,"descriptive; relocations counted from consecutive stock lists"
+Month 2,27,0.5325,0.3383,147.894,"descriptive; relocations counted from consecutive stock lists"
+Month 3,25,0.5698,0.2745,231.442,"descriptive; relocations counted from consecutive stock lists"
+Days 92-110,13,0.5971,0.2234,226.289,"descriptive; relocations counted from consecutive stock lists"
+Days 111-134,23,0.6433,0.2123,355.97,"descriptive; relocations counted from consecutive stock lists"
+Days 139-152 (window A),13,0.5965,0.1398,316.834,"descriptive; relocations counted from consecutive stock lists"
+Days 153-177 (intermediate),25,0.5781,0.1985,,"descriptive; relocations counted from consecutive stock lists"
+Days 178-201 (window B),19,0.6453,0.2523,259.308,"descriptive; relocations counted from consecutive stock lists"

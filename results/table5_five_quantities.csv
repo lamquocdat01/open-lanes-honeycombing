@@ -1,0 +1,41 @@
+period,quantity,value,lo,hi,n_lots,status
+Month 1,K median,18.0,3.0,20.0,15,existing (S0)
+Month 1,K peak,19.0,6.0,20.05,15,existing (S0)
+Month 1,lanes used / minimum,1.8919,1.5982,2.3462,15,existing (S0)
+Month 1,share of pallets into a part-filled lane of the lot,0.903,0.8781,0.9172,15,existing (S0)
+Month 1,trapped share of all positions,0.2993,,,438,existing (S0)
+Month 2,K median,17.0,16.0,18.0,177,existing (S0)
+Month 2,K peak,19.0,18.0,20.0,177,existing (S0)
+Month 2,lanes used / minimum,1.7492,1.6541,1.8654,177,existing (S0)
+Month 2,share of pallets into a part-filled lane of the lot,0.9113,0.9052,0.9162,177,existing (S0)
+Month 2,trapped share of all positions,0.3383,,,493,existing (S0)
+Month 3,K median,17.0,15.0,18.0,131,existing (S0)
+Month 3,K peak,18.0,18.0,19.0,131,existing (S0)
+Month 3,lanes used / minimum,1.6386,1.5397,1.7681,131,existing (S0)
+Month 3,share of pallets into a part-filled lane of the lot,0.9163,0.9095,0.9216,131,existing (S0)
+Month 3,trapped share of all positions,0.2745,,,532,existing (S0)
+Days 92-110,K median,18.0,11.5,18.0,40,existing (S0)
+Days 92-110,K peak,18.5,14.0,19.0,40,existing (S0)
+Days 92-110,lanes used / minimum,1.7597,1.5273,2.2083,40,existing (S0)
+Days 92-110,share of pallets into a part-filled lane of the lot,0.9106,0.888,0.9232,40,existing (S0)
+Days 92-110,trapped share of all positions,0.2234,,,386,existing (S0)
+Days 111-134,K median,15.0,12.0,16.0,175,existing (S0)
+Days 111-134,K peak,17.0,14.0,18.0,175,existing (S0)
+Days 111-134,lanes used / minimum,1.5548,1.4844,1.6418,175,existing (S0)
+Days 111-134,share of pallets into a part-filled lane of the lot,0.9212,0.9166,0.9251,175,existing (S0)
+Days 111-134,trapped share of all positions,0.2123,,,430,existing (S0)
+Days 139-152 (window A),K median,16.25,12.0,18.0,94,existing (PN)
+Days 139-152 (window A),K peak,18.0,15.0,19.0,94,exploratory
+Days 139-152 (window A),lanes used / minimum,1.4899,1.4106,1.5866,94,existing (PN)
+Days 139-152 (window A),share of pallets into a part-filled lane of the lot,0.9241,0.9189,0.9282,94,exploratory
+Days 139-152 (window A),trapped share of all positions,0.1398,,,13,existing (PN); n = days
+Days 153-177 (intermediate),K median,16.0,14.5,18.0,232,existing (PN)
+Days 153-177 (intermediate),K peak,19.0,18.0,20.0,232,exploratory
+Days 153-177 (intermediate),lanes used / minimum,1.6522,1.5875,1.7331,232,existing (PN)
+Days 153-177 (intermediate),share of pallets into a part-filled lane of the lot,0.9162,0.9119,0.9197,232,exploratory
+Days 153-177 (intermediate),trapped share of all positions,0.1985,,,25,exploratory; n = days
+Days 178-201 (window B),K median,13.25,11.0,15.0,208,existing (PN)
+Days 178-201 (window B),K peak,16.5,13.0,19.0,208,exploratory
+Days 178-201 (window B),lanes used / minimum,1.619,1.515,1.786,208,existing (PN)
+Days 178-201 (window B),share of pallets into a part-filled lane of the lot,0.9183,0.91,0.9236,208,exploratory
+Days 178-201 (window B),trapped share of all positions,0.2523,,,19,existing (PN); n = days

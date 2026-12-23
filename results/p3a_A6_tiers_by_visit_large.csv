@@ -1,0 +1,9 @@
+visits,lots,tiers_log,lo,hi,tiers_rule,status
+1-1,12,3.556,3.167,3.889,3.253,exploratory
+2-2,12,5.361,4.778,5.861,4.662,exploratory
+3-5,12,5.583,5.111,6.009,5.486,exploratory
+6-10,12,5.811,5.428,6.094,5.732,exploratory
+11-20,12,6.172,5.825,6.431,5.747,exploratory
+21-40,12,7.698,7.405,7.974,5.747,exploratory
+41-80,12,8.795,8.621,8.967,5.747,exploratory
+>80,5,9.0,9.0,9.0,5.747,exploratory

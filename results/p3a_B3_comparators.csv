@@ -1,0 +1,46 @@
+set,lots,method,role,total_error,lo,hi,err_20-80,err_81-500,err_>500,wmape,diff_rule_minus,diff_lo,diff_hi,status
+all,302,rule (locked),rule,0.1417,0.0562,0.2412,0.2806,0.1721,-0.0275,0.4849,0.0,0.0,0.0,exploratory
+all,302,E1 mean W per bin,D3 set,0.1641,0.0711,0.268,0.653,0.0557,-0.0086,0.5659,-0.081,-0.1301,-0.0286,exploratory
+all,302,E2 isotonic W on n,D3 set,0.1613,0.07,0.2673,0.5966,0.0639,0.0091,0.5613,-0.0764,-0.1225,-0.0264,exploratory
+all,302,"E3x K per bin, exact",D3 set,0.0572,-0.041,0.1765,0.1782,0.0902,-0.1032,0.706,-0.2211,-0.2834,-0.1548,exploratory
+all,302,"E3e K per bin, expected",D3 set,0.0877,0.005,0.1796,-0.1264,0.1533,0.1277,0.52,-0.0351,-0.0812,0.0188,exploratory
+all,302,"E4x K by size and source, exact",D3 set,0.0213,-0.075,0.131,-0.0519,0.1197,-0.1143,0.6324,-0.1475,-0.1989,-0.0935,exploratory
+all,302,"E4e K by size and source, expected",D3 set,0.0189,-0.0527,0.1001,-0.3181,0.1134,0.099,0.4505,0.0344,-0.0075,0.0807,exploratory
+all,302,"S0x K 3/17/20, exact",reference,0.0367,-0.0693,0.1599,-0.5237,0.333,-0.1032,0.7091,-0.2242,-0.2868,-0.1575,exploratory
+all,302,"S0e K 3/17/20, expected",reference,0.0096,-0.0742,0.0997,-0.5785,0.1856,0.1277,0.5101,-0.0252,-0.0779,0.0327,exploratory
+all,302,"K1 one open lane, exact",reference,-0.9151,-0.9241,-0.9053,-0.8584,-0.9275,-0.9353,0.9205,-0.4356,-0.4982,-0.3634,exploratory
+all,302,H1 mean W per bin and source,harder set,0.1796,0.0936,0.2737,0.5979,0.1118,-0.0172,0.4869,-0.002,-0.0344,0.0313,exploratory
+all,302,H2 isotonic per source,harder set,0.1658,0.0833,0.2559,0.3397,0.1593,0.0415,0.4976,-0.0127,-0.0502,0.0269,exploratory
+all,302,"H3 K per bin and source, exact",harder set,0.0418,-0.0563,0.1569,0.0297,0.1314,-0.1245,0.6535,-0.1686,-0.2261,-0.1101,exploratory
+all,302,H4 median W per bin,harder set,0.0445,-0.0342,0.1381,0.1379,0.0434,-0.0269,0.5057,-0.0208,-0.0655,0.0282,exploratory
+all,302,H5 median W per bin and source,harder set,0.0497,-0.0259,0.1386,0.1795,0.0439,-0.0411,0.4312,0.0537,0.0246,0.0868,exploratory
+line,184,rule (locked),rule,0.083,-0.0026,0.175,0.5421,0.0743,-0.0519,0.3715,0.0,0.0,0.0,exploratory
+line,184,E1 mean W per bin,D3 set,-0.0759,-0.1441,-0.0035,-0.2846,-0.0673,-0.0232,0.3666,0.0049,-0.0355,0.0516,exploratory
+line,184,E2 isotonic W on n,D3 set,-0.0624,-0.1324,0.0108,-0.2878,-0.0532,-0.0055,0.3674,0.0041,-0.0362,0.0507,exploratory
+line,184,"E3x K per bin, exact",D3 set,-0.0879,-0.1898,0.026,-0.4593,-0.0012,-0.1241,0.6078,-0.2363,-0.307,-0.1655,exploratory
+line,184,"E3e K per bin, expected",D3 set,0.0042,-0.0754,0.0888,-0.5844,0.0517,0.1107,0.4088,-0.0373,-0.0891,0.0225,exploratory
+line,184,"E4x K by size and source, exact",D3 set,0.0594,-0.055,0.1737,0.2753,0.1169,-0.1161,0.5975,-0.226,-0.2858,-0.1706,exploratory
+line,184,"E4e K by size and source, expected",D3 set,0.0556,-0.0237,0.1383,-0.2375,0.0887,0.0916,0.3914,-0.0199,-0.0582,0.0228,exploratory
+line,184,"S0x K 3/17/20, exact",reference,-0.0242,-0.1348,0.0976,-0.8302,0.1758,-0.1241,0.6216,-0.2501,-0.3192,-0.1782,exploratory
+line,184,"S0e K 3/17/20, expected",reference,-0.025,-0.1052,0.0613,-0.8338,0.0462,0.1107,0.4122,-0.0406,-0.0978,0.0235,exploratory
+line,184,"K1 one open lane, exact",reference,-0.9357,-0.9424,-0.9279,-0.9473,-0.9327,-0.9372,0.9367,-0.5652,-0.6248,-0.4972,exploratory
+line,184,H1 mean W per bin and source,harder set,0.0941,0.01,0.1833,0.4202,0.0953,-0.0151,0.3711,0.0004,-0.0167,0.0175,exploratory
+line,184,H2 isotonic per source,harder set,0.0923,0.01,0.1787,-0.0024,0.1401,0.0363,0.3898,-0.0183,-0.0519,0.015,exploratory
+line,184,"H3 K per bin and source, exact",harder set,0.0835,-0.033,0.2125,0.3671,0.1465,-0.1241,0.6297,-0.2581,-0.3247,-0.1959,exploratory
+line,184,H4 median W per bin,harder set,-0.1081,-0.1752,-0.0373,-0.446,-0.0838,-0.0416,0.3599,0.0116,-0.0351,0.0636,exploratory
+line,184,H5 median W per bin and source,harder set,0.068,-0.0163,0.1592,0.5266,0.0442,-0.039,0.3659,0.0056,-0.0101,0.0225,exploratory
+off-line,118,rule (locked),rule,0.4433,0.1754,0.784,0.0952,1.3778,8.474,1.0673,0.0,0.0,0.0,exploratory
+off-line,118,E1 mean W per bin,D3 set,1.3966,1.0109,1.9165,1.3178,1.572,5.0885,1.5897,-0.5224,-0.8294,-0.2877,exploratory
+off-line,118,E2 isotonic W on n,D3 set,1.3102,0.9324,1.8208,1.2236,1.508,5.0868,1.5572,-0.4899,-0.7671,-0.2757,exploratory
+off-line,118,"E3x K per bin, exact",D3 set,0.8021,0.4916,1.1968,0.6301,1.2172,7.176,1.2105,-0.1433,-0.313,0.0007,exploratory
+off-line,118,"E3e K per bin, expected",D3 set,0.5166,0.2513,0.8674,0.1983,1.4063,6.044,1.0911,-0.0238,-0.0864,0.031,exploratory
+off-line,118,"E4x K by size and source, exact",D3 set,-0.1747,-0.3355,0.0298,-0.2839,0.154,0.5137,0.8114,0.2559,0.0978,0.4669,exploratory
+off-line,118,"E4e K by size and source, expected",D3 set,-0.1701,-0.3168,0.0201,-0.3753,0.4178,2.6523,0.7543,0.313,0.1666,0.5123,exploratory
+off-line,118,"S0x K 3/17/20, exact",reference,0.3497,0.0441,0.7054,-0.3064,2.2719,7.176,1.1584,-0.0911,-0.2642,0.0964,exploratory
+off-line,118,"S0e K 3/17/20, expected",reference,0.1873,-0.0676,0.5004,-0.3976,1.9054,6.044,1.0129,0.0543,-0.0548,0.1846,exploratory
+off-line,118,"K1 one open lane, exact",reference,-0.8093,-0.8447,-0.7611,-0.7954,-0.8634,-0.268,0.837,0.2302,0.0229,0.5025,exploratory
+off-line,118,H1 mean W per bin and source,harder set,0.6186,0.364,0.9765,0.7239,0.3158,-0.76,1.0816,-0.0143,-0.2038,0.156,exploratory
+off-line,118,H2 isotonic per source,harder set,0.5433,0.3018,0.883,0.5821,0.3958,1.8765,1.0514,0.0158,-0.139,0.1623,exploratory
+off-line,118,"H3 K per bin and source, exact",harder set,-0.1724,-0.3181,0.0237,-0.2095,-0.0543,-0.268,0.7761,0.2912,0.1259,0.5076,exploratory
+off-line,118,H4 median W per bin,harder set,0.8284,0.5166,1.2309,0.5519,1.6114,5.1,1.2543,-0.187,-0.3478,-0.0649,exploratory
+off-line,118,H5 median W per bin and source,harder set,-0.0441,-0.2026,0.156,-0.0666,0.04,-0.76,0.7668,0.3005,0.1419,0.5032,exploratory

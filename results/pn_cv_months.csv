@@ -1,0 +1,7 @@
+tag,lots,ratio,ratio_lo,ratio_hi,K,K_lo,K_hi,H1,total,groups,bins_ok,bins,need,H2,diff,lo,hi,H3,err_all,err_20-80,err_81-500,err_>500,d3
+cv,1017,1.62,1.58,1.664,16.0,15.0,16.0,True,True,True,6,8,6,True,-0.233,-0.263,-0.201,True,,,,,
+cv month 1,124,,,,,,,,False,False,4,6,5,False,,,,,0.325,0.475,0.379,-0.041,-0.37
+cv month 2,268,,,,,,,,True,False,2,8,6,False,,,,,-0.213,-0.55,-0.066,-0.137,-0.163
+cv month 3,273,,,,,,,,True,True,6,8,6,True,,,,,0.037,-0.225,0.139,0.02,-0.199
+cv month 4,259,,,,,,,,True,True,6,8,6,True,,,,,0.057,-0.042,0.107,0.031,-0.284
+cv month 5,93,,,,,,,,False,False,7,7,6,False,,,,,0.292,0.664,0.269,0.093,-0.308

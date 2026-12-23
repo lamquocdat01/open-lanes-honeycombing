@@ -1,0 +1,49 @@
+bin,lots,K_meas,K_rule,L_meas,L_rule,counted,within3,zone
+20-30,53,3.0,2.0,7.208,5.069,True,True,development
+31-50,131,4.0,3.0,8.252,6.393,True,True,development
+51-80,91,7.0,4.0,10.967,9.626,True,True,development
+81-140,141,10.0,7.0,13.617,13.598,True,True,development
+141-240,170,16.0,16.0,17.735,18.605,True,True,development
+241-500,295,18.0,17.0,28.149,28.35,True,True,development
+501-1000,96,20.0,16.0,50.708,52.231,True,False,development
+>1000,40,20.0,16.0,69.75,71.881,True,False,development
+20-30,53,3.0,2.0,7.208,5.01,True,True,"development, month held out"
+31-50,131,4.0,3.0,8.252,6.31,True,True,"development, month held out"
+51-80,91,7.0,4.0,10.967,9.558,True,True,"development, month held out"
+81-140,141,10.0,7.0,13.617,13.478,True,True,"development, month held out"
+141-240,170,16.0,16.0,17.735,18.447,True,True,"development, month held out"
+241-500,295,18.0,17.0,28.149,28.265,True,True,"development, month held out"
+501-1000,96,20.0,16.0,50.708,52.23,True,False,"development, month held out"
+>1000,40,20.0,16.0,69.75,71.871,True,False,"development, month held out"
+20-30,13,3.0,2.0,7.154,4.146,True,True,semi-clean
+31-50,21,3.0,2.5,6.714,5.969,True,True,semi-clean
+51-80,27,5.0,4.0,10.741,9.09,True,True,semi-clean
+81-140,43,7.0,7.0,13.535,13.754,True,True,semi-clean
+141-240,26,15.0,16.0,19.231,18.811,True,True,semi-clean
+241-500,79,19.0,17.0,29.557,28.13,True,True,semi-clean
+501-1000,28,21.0,16.0,53.643,53.507,True,False,semi-clean
+>1000,10,21.0,16.0,67.9,70.346,True,False,semi-clean
+20-30,18,2.0,2.0,5.056,4.277,True,True,test A+B
+31-50,48,2.0,2.0,5.0,5.64,True,True,test A+B
+51-80,36,4.25,4.0,9.361,9.992,True,True,test A+B
+81-140,35,7.0,7.0,11.086,13.43,True,True,test A+B
+141-240,28,16.25,17.0,19.286,18.658,True,True,test A+B
+241-500,81,19.0,17.0,28.0,28.567,True,True,test A+B
+501-1000,45,20.0,16.0,51.978,52.461,True,False,test A+B
+>1000,11,21.0,16.0,86.455,71.215,True,False,test A+B
+20-30,7,2.0,2.0,3.714,4.559,True,True,test A
+31-50,11,2.0,2.0,2.727,5.483,True,True,test A
+51-80,13,10.0,13.0,11.462,13.145,True,True,test A
+81-140,7,6.0,8.0,9.429,13.532,True,True,test A
+141-240,11,16.0,17.0,17.818,18.573,True,True,test A
+241-500,28,18.0,17.0,27.286,28.124,True,True,test A
+501-1000,12,19.0,17.0,48.5,49.51,True,True,test A
+>1000,5,21.0,16.0,63.8,69.222,True,False,test A
+20-30,11,3.0,2.0,5.909,4.096,True,True,test B
+31-50,37,2.5,2.0,5.676,5.685,True,True,test B
+51-80,23,3.0,3.0,8.174,8.196,True,True,test B
+81-140,28,8.0,7.0,11.5,13.428,True,True,test B
+141-240,17,18.0,17.0,20.235,18.697,True,True,test B
+241-500,53,19.0,17.0,28.377,28.81,True,True,test B
+501-1000,33,21.0,16.0,53.242,53.535,True,False,test B
+>1000,6,22.5,16.0,105.333,72.878,True,False,test B
