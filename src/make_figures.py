@@ -1,6 +1,6 @@
 """Figures of the article and of its online supplement, drawn from the summary tables in results/.
 Usage: python make_figures.py [output folder]     (default: ../figures)
-Not included: Figure 7, which plots single lots; the per-lot data are not released. Figure numbers in the file names are those of the source files, not of the printed article."""
+Not included: Figure 6 and panel (b) of Figure 8, which plot single lots; the per-lot data are not released. Figure numbers in the file names are those of the source files, not of the printed article."""
 import sys, pathlib, numpy as np, pandas as pd, matplotlib as mpl; mpl.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle, Patch
 RES = pathlib.Path(__file__).resolve().parent.parent/'results'; OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else RES.parent/'figures'; OUT.mkdir(parents=True, exist_ok=True)
@@ -151,6 +151,29 @@ def open_lots():
         a.set_title(nm); a.set_xlabel('Tiers per block in the model, c'); a.set_xticks((1,3,6,9)); a.set_xlim(0, 9.7); a.set_ylim(0, 102)
     A[0].set_ylabel('Filling degree of used lanes (%)'); A[0].legend(loc='lower left', fontsize=8); f.tight_layout(rect=(0,.05,1,1)); f.text(.01, .005, 'Simulation on the open lot stream (368 batches, 130 days), lanes of 20. Several points per s: different m.', fontsize=7.5, color=SUB); save(f, 'figS7_open_lots')
 
+# scenario bank
+POLICY = {'P1':(SUB,'-','P1 one lane at a time'),'P2-2':(RAMP[0],'-','P2 at most 2 lanes'),'P2-4':(RAMP[1],'-','P2 at most 4 lanes'),'P2-8':(RAMP[3],'-','P2 at most 8 lanes'),'P3':(C3,'-','P3 nearest lane in block'),'P4':(C2,'-','P4 even over tiers'),'P5':(INK,'-','P5 trip model')}
+def bank():
+    f, A = plt.subplots(1, 2, figsize=(7.4, 3.3), gridspec_kw={'width_ratios':[1.25, 1]}); t = rd('p8_size_profile_ample'); a = A[0]
+    for k, (c, l, nm) in POLICY.items(): g = t[(t.policy == k)&(t.s == 4)].sort_values('n_mean'); a.plot(g.n_mean, g.W_mean, color=c, ls=l, lw=2 if k == 'P5' else 1.4, marker='o', ms=3, label=nm)
+    a.set_xscale('log'); a.set_xticks((20,50,100,200,500,1000,2000), ('20','50','100','200','500','1,000','2,000')); a.minorticks_off(); a.set_xlabel('Pallets in the lot (mean of size group)'); a.set_ylabel('Mean trapped positions at closing'); a.set_ylim(0, 640); a.set_title('(a) Simulated stores, 3 blocks, 9 tiers, depth 20'); a.legend(fontsize=6.9, loc='upper right', ncol=2, columnspacing=1, handlelength=1.5)
+    b = A[1]; q = rd('p8_transfer_ample'); q = q[(q.ref == '3-9-20')&(q.change == 'all layouts')].set_index('policy'); N = list(POLICY)[::-1]
+    for i, k in enumerate(N): r = q.loc[k]; b.plot([r.tabK_median, r.model_median], [i, i], color='#c8c8c8', lw=2, zorder=1); b.plot(r.tabK_median, i, 's', color=C1, ms=6.5, mec='white', mew=.6, label='Look-up table' if i == 0 else None); b.plot(r.model_median, i, 'o', color=C2, ms=6.5, mec='white', mew=.6, label='Trip model' if i == 0 else None)
+    b.set_yticks(range(len(N)), N); b.set_ylim(-.6, len(N)+.5); b.set_xlim(0); b.grid(axis='y', visible=False); b.set_xlabel('Weighted absolute error of W (median)'); b.set_title('(b) Carried over to 63 other layouts'); b.legend(fontsize=7.3, loc='upper right', ncol=2, columnspacing=1); f.tight_layout(); save(f, 'fig9_bank')
+def nu_policies(a):
+    t = rd('p8_nu_curve_ample'); x = np.geomspace(.03, 60, 300); g = t[t.policy == 'P5']; 
+    for k, (c, l, nm) in POLICY.items(): g = t[t.policy == k]; a.plot(g.nu, g.share*100, 'o', color=c, ms=4, mec='white', mew=.4, label=nm)
+    a.plot(x, 100/(1+2*x), color='#d0006f', lw=1.2, ls=':', label='1/(1 + 2ν)', zorder=1); a.set_xscale('log'); a.set_xticks((.1,.3,1,3,10,30), ('0.1','0.3','1','3','10','30')); a.minorticks_off(); a.set_xlim(.05, 60); a.set_ylim(0, 100); a.set_xlabel('ν = n/(Cd), C = slots or lanes the rule can hold open'); a.set_ylabel("Trapped share of the lot's lanes at closing (%)"); a.set_title('(a) Simulated placement rules, all layouts'); a.legend(fontsize=6.7, loc='upper right')
+def bank_more():
+    f, A = plt.subplots(1, 2, figsize=(7.4, 3.2)); t = rd('p8_size_profile_ample'); a = A[0]
+    for k, (c, l, nm) in POLICY.items(): g = t[(t.policy == k)&(t.s == 4)].sort_values('n_mean'); a.plot(g.n_mean, g.K_mean, color=c, ls=l, lw=2 if k == 'P5' else 1.4, marker='o', ms=3, label=nm)
+    a.set_xscale('log'); a.set_xticks((20,50,100,200,500,1000,2000), ('20','50','100','200','500','1,000','2,000')); a.minorticks_off(); a.set_ylim(0, 39); a.set_xlabel('Pallets in the lot (mean of size group)'); a.set_ylabel('Mean open lanes at closing'); a.set_title('(a) Open lanes by lot size'); a.legend(fontsize=6.7, loc='upper left', ncol=2, columnspacing=1, handlelength=1.5)
+    b = A[1]; t = pd.read_csv(RES/'p8_cells.csv.gz'); t = t[(t.stream == 'LN500-1.0')&(t.s == 4)&(t.B == 3)&(t['T'] == 9)&(t.fill == .6)&(t.tau == 30000)&t.feasible]
+    for i, (k, (c, l, nm)) in enumerate(POLICY.items()): g = t[t.policy == k].sort_values('d'); b.errorbar(g.d+(i-3)*.28, g.trapped*100, yerr=[(g.trapped-g.trapped_lo)*100, (g.trapped_hi-g.trapped)*100], color=c, lw=2 if k == 'P5' else 1.4, marker='o', ms=3, elinewidth=.9)
+    b.set_xticks((5,10,20,30)); b.set_ylim(0); b.set_xlabel('Positions per lane, d'); b.set_ylabel('Trapped share of all positions (%)'); b.set_title('(b) Trapped share of the store'); f.tight_layout(); save(f, 'figS8_bank')
+def scaling_a():
+    f, a = plt.subplots(figsize=(4, 3.4)); nu_policies(a); f.tight_layout(); save(f, 'fig8_scaling_panel_a')
+
 if __name__ == '__main__':
-    mpl.rcParams.update(STYLE); [k() for k in (schematic, size_profile, periods, scalefree, persistence, comparators, match)]
+    mpl.rcParams.update(STYLE); [k() for k in (schematic, size_profile, periods, scalefree, persistence, comparators, match, bank, scaling_a)]
     mpl.rcParams.update({'axes.titlesize': 9, 'lines.linewidth': 1.8}); [k() for k in (four_sources, two_logs, K_L, W_errors, grid, open_lots)]

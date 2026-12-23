@@ -1,0 +1,26 @@
+zone,quantity,n,value,lo,hi,status
+development,relocations per day,83.0,242.2818,202.0657,288.2913,exploratory
+development,positions recovered per relocation,83.0,3.7167,3.3718,4.085,exploratory
+development,positions recovered per day,83.0,900.4917,723.1712,1088.8459,exploratory
+window A,relocations per day,11.0,316.834,230.5259,400.5669,exploratory
+window A,positions recovered per relocation,11.0,3.236,2.5543,3.9679,exploratory
+window A,positions recovered per day,11.0,1025.2595,710.0664,1315.1284,exploratory
+window B,relocations per day,15.0,259.3083,198.7517,326.9692,exploratory
+window B,positions recovered per relocation,15.0,5.5943,3.9656,7.2616,exploratory
+window B,positions recovered per day,15.0,1450.6434,1001.5228,1886.5977,exploratory
+A minus B,relocations per day,,57.5257,-53.6457,166.5475,exploratory
+A minus B,positions recovered per relocation,,-2.3583,-4.1257,-0.5803,exploratory
+window A,fill level,13.0,0.5965,0.5621,0.6319,exploratory
+window B,fill level,19.0,0.6453,0.6185,0.6715,exploratory
+window A,lots with a relocation after closing,94.0,0.1702,,,exploratory
+window A,relocations after closing per lot,94.0,1.5957,,,exploratory
+window A,hours from closing to the stock list (median),94.0,8.5645,,,exploratory
+window A,positions recovered after closing,94.0,856.0,,,exploratory
+window A,measured W,94.0,9307.0,,,exploratory
+window A,lots with a pallet that changed lane since the stock list before,94.0,0.1702,,,exploratory
+window B,lots with a relocation after closing,208.0,0.1538,,,exploratory
+window B,relocations after closing per lot,208.0,1.0529,,,exploratory
+window B,hours from closing to the stock list (median),208.0,9.0474,,,exploratory
+window B,positions recovered after closing,208.0,1711.0,,,exploratory
+window B,measured W,208.0,23502.0,,,exploratory
+window B,lots with a pallet that changed lane since the stock list before,208.0,0.1923,,,exploratory

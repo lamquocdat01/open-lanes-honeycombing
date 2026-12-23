@@ -14,3 +14,6 @@ The files themselves are not posted, because they describe the store in detail. 
 | `ANALYSIS_LOCK.md` | list of locked results after the test | `dbb622e9aa7f23f01938d53668947c373a5fc9338a641a7df96b5a6470c07335` | 205 |
 | `EXPLORATORY_PLAN_P3a.md` | plan of the exploratory analyses, base version, then with one supplement | `b5ad69ab416dcc9e5fb4675fea990330d3b4e6d7658ddae7f141df0c432f1207` | 205 |
 | `EXPLORATORY_PLAN_P3a.md` | plan of the exploratory analyses, base version, then with one supplement | `5b85154978add42e07025ab4c7ec0e98948f6ff5b2a5914bee81e266874660f2` | 205 |
+| `SIM_PLAN_P8.md` | plan of the scenario bank: factors, placement rules, seeds, criteria | `dbdfea99415c3f04e62a560dec13cfe520e0b28d57d6319edec71e915e002a43` | 205 |
+| `src/p8_sim.py` | simulation program of the scenario bank (included) | `693b8d79eb924bfc4ebe8e8caaa1d8d957770443a67179aa0c976c146a2cc9a2` | 205 |
+| `EXPLORATORY_PLAN_P8b.md` | plan of two exploratory analyses: single lots against the scaling relation, relocations in window A | `07f57d90e3a02b75c315d9a9207427ede58a5cbf410c5fd836f20c9d5239abcf` | 205 |

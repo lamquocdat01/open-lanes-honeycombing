@@ -1,0 +1,22 @@
+model,term,lots,coef,lo,hi,R2,status
+window only,constant,302,6.3856,-4.7258,16.9137,0.0306,exploratory
+window only,A,302,28.9356,11.7108,46.5012,0.0306,exploratory
+plan,constant,302,-13.5441,-28.856,1.0504,0.1748,exploratory
+plan,moved,302,4.8672,2.708,6.1212,0.1748,exploratory
+plan,gap_h,302,1.0214,0.3156,1.703,0.1748,exploratory
+plan,A,302,29.0783,12.1943,45.3848,0.1748,exploratory
+plus retrieved pallets,constant,302,-8.7353,-23.9516,4.9181,0.243,exploratory
+plus retrieved pallets,moved,302,5.463,3.7383,6.5534,0.243,exploratory
+plus retrieved pallets,gap_h,302,1.0149,0.3598,1.7021,0.243,exploratory
+plus retrieved pallets,retrieved,302,-0.533,-0.9979,-0.0092,0.243,exploratory
+plus retrieved pallets,A,302,30.5672,13.9643,46.6557,0.243,exploratory
+plus lane changes from stock lists,constant,302,-12.0849,-27.7322,2.6169,0.2044,exploratory
+plus lane changes from stock lists,moved,302,5.54,3.7414,6.478,0.2044,exploratory
+plus lane changes from stock lists,moved_list,302,-1.0548,-4.1686,-0.681,0.2044,exploratory
+plus lane changes from stock lists,gap_h,302,0.9856,0.2945,1.6921,0.2044,exploratory
+plus lane changes from stock lists,A,302,31.1079,15.2835,47.3541,0.2044,exploratory
+plus source of the lot,constant,302,-2.1886,-20.552,14.7426,0.189,exploratory
+plus source of the lot,moved,302,5.2508,2.8911,6.6874,0.189,exploratory
+plus source of the lot,gap_h,302,0.9638,0.2516,1.6591,0.189,exploratory
+plus source of the lot,line_lot,302,-19.0938,-34.3158,-3.2797,0.189,exploratory
+plus source of the lot,A,302,30.9922,15.1191,47.0681,0.189,exploratory
